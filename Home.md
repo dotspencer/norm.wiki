@@ -8,6 +8,7 @@ Welcome to the norm wiki!
 - [ ] Settings Page
 - [ ] Email verification
 - [ ] Review page -> Google Review Link
+- [ ] Review page -> Complaint form
 
 ### Phase 2 todos
 - [ ] Stats page (analytics)
